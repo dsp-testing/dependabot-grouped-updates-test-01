@@ -75,16 +75,16 @@ updates:
   #         - "rails"
   #       group-by: dependency-name
 
-  # # Test 3: group-by with multi-directory (bundler)
-  # - package-ecosystem: "bundler"
-  #   directories:
-  #     - "/group-by/bundler-multi-dir/app-a"
-  #     - "/group-by/bundler-multi-dir/app-b"
-  #   schedule:
-  #     interval: "weekly"
-  #   groups:
-  #     per-dependency:
-  #       group-by: dependency-name
+  # Test 3: group-by with multi-directory (bundler)
+  - package-ecosystem: "bundler"
+    directories:
+      - "/group-by/bundler-multi-dir/app-a"
+      - "/group-by/bundler-multi-dir/app-b"
+    schedule:
+      interval: "weekly"
+    groups:
+      per-dependency:
+        group-by: dependency-name
 
   # # Test 4: group-by as sole rule (npm, single directory)
   # - package-ecosystem: "npm"
